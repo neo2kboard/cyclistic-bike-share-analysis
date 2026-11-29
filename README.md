@@ -70,7 +70,7 @@ The following data preparation steps were performed:
 
 ### Dashboard Preview
 
-<img width="1249" height="999" alt="bikeshare_analysis_dashboard" src="https://github.com/user-attachments/assets/fac4ff49-b55c-434e-9f6f-12a79e8fab7b" />
+<img width="1249" height="999" alt="bikeshare_analysis_dashboard" src="https://github.com/user-attachments/assets/34fbb97a-defd-4c4f-bd22-39db2e1e3236" />
 
 ### Interactive Dashboard
 
